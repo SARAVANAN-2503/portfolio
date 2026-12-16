@@ -27,7 +27,15 @@ export function Footer() {
               indicator that never changes state is noise, and the sentence
               already says the same thing. */}
           <span className="text-[13px] text-muted">
-            Full-Stack Developer, open to work
+            Full-Stack Developer, open to work &middot;{' '}
+            <a
+              href="https://krelyvo.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:text-volt-text"
+            >
+              KRELYVO Studio
+            </a>
           </span>
         </div>
 
